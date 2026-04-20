@@ -1,0 +1,256 @@
+// Classic Web Chat Server - Prisma Schema
+// Database: SQLite (for local development)
+// Schema Version: 1.0.0
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================
+// USER MODELS
+// ============================================
+
+model User {
+  id           String     @id @default(uuid())
+  username     String     @unique
+  email        String     @unique
+  passwordHash String
+  displayName  String?
+  avatarUrl    String?
+  status       UserStatus @default(OFFLINE)
+  lastSeen     DateTime   @default(now())
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+
+  // Relations
+  sentMessages   Message[]    @relation("SentMessages")
+  friends        Friend[]     @relation("UserFriends")
+  friendsOf      Friend[]     @relation("FriendUsers")
+  blockedUsers   Block[]      @relation("UserBlocks")
+  blockedBy      Block[]      @relation("UserBlockedBy")
+  roomMemberships RoomMember[]
+  files          File[]
+  sessions       Session[]
+  ownedRooms     Room[]       @relation("RoomOwner")
+  bansExecuted   RoomBan[]    @relation("BanExecutor")
+  bansReceived   RoomBan[]    @relation("BannedUser")
+
+  // Indexes for performance
+  @@index([username])
+  @@index([status])
+  @@index([email])
+  @@index([lastSeen])
+  @@index([createdAt])
+}
+
+model Session {
+  id           String    @id @default(uuid())
+  userId       String
+  token        String    @unique
+  refreshToken String    @unique
+  browserInfo  String?
+  ipAddress    String?   // IPv6 addresses can be up to 45 chars
+  expiresAt    DateTime
+  createdAt    DateTime  @default(now())
+  lastActivity DateTime  @default(now())
+  revokedAt    DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([token])
+  @@index([refreshToken])
+  @@index([expiresAt])
+  @@index([revokedAt])
+  @@index([userId, expiresAt])
+  @@index([createdAt])
+}
+
+// ============================================
+// FRIEND & BLOCK SYSTEM
+// ============================================
+
+model Friend {
+  id          String       @id @default(uuid())
+  userId      String
+  friendId    String
+  status      FriendStatus @default(PENDING)
+  requestText String?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+
+  user   User @relation("UserFriends", fields: [userId], references: [id], onDelete: Cascade)
+  friend User @relation("FriendUsers", fields: [friendId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, friendId])
+  @@index([userId])
+  @@index([friendId])
+  @@index([status])
+  @@index([userId, status])
+  @@index([friendId, status])
+}
+
+model Block {
+  id        String   @id @default(uuid())
+  blockerId String
+  blockedId String
+  reason    String?
+  createdAt DateTime @default(now())
+
+  blocker User @relation("UserBlocks", fields: [blockerId], references: [id], onDelete: Cascade)
+  blocked User @relation("UserBlockedBy", fields: [blockedId], references: [id], onDelete: Cascade)
+
+  @@unique([blockerId, blockedId])
+  @@index([blockerId])
+  @@index([blockedId])
+  @@index([createdAt])
+}
+
+// ============================================
+// CHAT ROOM MODELS
+// ============================================
+
+model Room {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  description String?
+  isPrivate   Boolean  @default(false)
+  isArchived  Boolean  @default(false)
+  ownerId     String
+  maxMembers  Int?     @default(100) // Null = unlimited
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Relations
+  messages Message[]
+  members  RoomMember[]
+  bans     RoomBan[]
+  owner    User       @relation("RoomOwner", fields: [ownerId], references: [id], onDelete: Restrict)
+
+  @@index([isPrivate])
+  @@index([name])
+  @@index([isArchived])
+  @@index([createdAt])
+  @@index([ownerId])
+  @@index([isPrivate, createdAt]) // For listing public rooms by date
+}
+
+model RoomMember {
+  id         String    @id @default(uuid())
+  roomId     String
+  userId     String
+  role       RoomRole  @default(MEMBER)
+  joinedAt   DateTime  @default(now())
+  lastReadAt DateTime  @default(now())
+  mutedUntil DateTime?
+
+  room Room @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([roomId, userId])
+  @@index([roomId])
+  @@index([userId])
+  @@index([roomId, joinedAt]) // For paginating members by join time
+}
+
+model RoomBan {
+  id          String    @id @default(uuid())
+  roomId      String
+  userId      String
+  bannedBy    String
+  reason      String?
+  bannedAt    DateTime  @default(now())
+  expiresAt   DateTime? // Null = permanent ban
+  isUnbanned  Boolean   @default(false)
+  unbannedAt  DateTime?
+
+  room         Room @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  bannedUser   User @relation("BannedUser", fields: [userId], references: [id], onDelete: Cascade)
+  executor     User @relation("BanExecutor", fields: [bannedBy], references: [id], onDelete: Cascade)
+
+  @@unique([roomId, userId])
+  @@index([roomId])
+  @@index([userId])
+  @@index([bannedAt])
+  @@index([expiresAt])
+  @@index([isUnbanned])
+  @@index([roomId, isUnbanned, expiresAt]) // For getting active bans
+}
+
+// ============================================
+// MESSAGING MODELS
+// ============================================
+
+model Message {
+  id         String      @id @default(uuid())
+  roomId     String
+  senderId   String
+  content    String
+  type       MessageType @default(TEXT)
+  isDeleted  Boolean     @default(false)
+  deletedAt  DateTime?
+  deletedBy  String?     // User ID who deleted
+  replyToId  String?
+  editedAt   DateTime?
+  editCount  Int         @default(0)
+  createdAt  DateTime    @default(now())
+  updatedAt  DateTime    @updatedAt
+
+  room    Room      @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  sender  User      @relation("SentMessages", fields: [senderId], references: [id], onDelete: Restrict)
+  replyTo Message?  @relation("ReplyTo", fields: [replyToId], references: [id], onDelete: SetNull)
+  replies Message[] @relation("ReplyTo")
+  files   File[]
+
+  @@index([roomId, createdAt])
+  @@index([senderId])
+  @@index([roomId, isDeleted, createdAt]) // For paginating non-deleted messages
+  @@index([replyToId])
+  @@index([type])
+  @@index([roomId, senderId, createdAt]) // For user message history in a room
+}
+
+// ============================================
+// FILE MODELS
+// ============================================
+
+model File {
+  id             String   @id @default(uuid())
+  messageId      String?
+  uploadedBy     String
+  filename       String
+  originalName   String
+  mimeType       String
+  size           Int      // in bytes
+  path           String
+  comment        String?
+  width          Int?     // For images
+  height         Int?     // For images
+  metadata       Json?
+  isPublic       Boolean  @default(false)
+  downloadCount  Int      @default(0)
+  createdAt      DateTime @default(now())
+
+  message   Message? @relation(fields: [messageId], references: [id], onDelete: SetNull)
+  uploader  User     @relation(fields: [uploadedBy], references: [id], onDelete: Restrict)
+
+  @@index([uploadedBy])
+  @@index([messageId])
+  @@index([mimeType])
+  @@index([createdAt])
+  @@index([isPublic])
+  @@index([uploadedBy, createdAt]) // For paginating user's files
+}
+
+// ============================================
+// ENUMS
+// ============================================
+
+
+
+

@@ -1,0 +1,85 @@
+
+> chat-client@1.0.0 dev
+> vite
+
+[32m✔[0m [33mConsole Ninja[0m extension is connected to [33mVite[0m, see [36mhttps://tinyurl.com/2vt8jxzw[0m
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m13127[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m15:55:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m15:55:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m15:56:21[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m15:57:14[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m15:57:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m15:57:48[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m16:10:19[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m16:12:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m16:13:52[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m16:52:14[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types/index.ts[22m
+[2m16:52:59[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m16:53:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m16:55:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx, /src/components/chat/MessageList.tsx, /src/components/chat/MemberList.tsx, /src/components/chat/RoomSettingsModal.tsx, /src/components/chat/MessageInput.tsx, /src/components/chat/FileUpload.tsx[22m
+[2m17:47:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx, /src/components/chat/MessageList.tsx[22m
+[2m18:02:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx, /src/components/chat/MessageList.tsx[22m
+[2m18:15:58[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/chat/MessageList.tsx, /src/components/chat/MessageInput.tsx[22m
+[2m18:18:12[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m18:18:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m18:21:26[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m18:22:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/chat/MessageList.tsx, /src/components/chat/MessageInput.tsx[22m
+[2m18:23:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/chat/MessageList.tsx, /src/components/chat/MessageInput.tsx[22m
+[2m18:44:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/chat/MessageList.tsx, /src/components/chat/MessageInput.tsx[22m
+[2m18:44:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/chat/MessageList.tsx, /src/components/chat/MessageInput.tsx[22m
+[2m18:46:02[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/chat/MessageList.tsx, /src/components/chat/MessageInput.tsx[22m
+[2m18:46:44[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/chat/MessageList.tsx, /src/components/chat/MessageInput.tsx[22m
+[2m19:06:08[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m19:06:33[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33m@supabase/supabase-js[32m[39m
+[2m19:06:33[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m19:06:44[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx, /src/components/chat/MessageList.tsx, /src/components/chat/MemberList.tsx, /src/components/chat/RoomSettingsModal.tsx, /src/components/chat/MessageInput.tsx, /src/components/chat/FileUpload.tsx[22m
+[2m19:08:19[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/chat/MemberList.tsx[22m
+[2m19:28:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m19:29:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m19:30:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m19:30:55[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m19:31:34[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m19:40:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m21:44:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/components/chat/CreateRoomModal.tsx, /src/components/chat/RoomList.tsx[22m
+[2m21:44:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m21:46:13[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/chat/RoomList.tsx, /src/index.css[22m
+[2m21:46:26[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/chat/RoomList.tsx, /src/index.css[22m
+[2m21:46:59[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/chat/RoomList.tsx, /src/index.css[22m
+[2m21:52:13[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m21:52:13[22m [36m[1m[vite][22m[39m server restarted.
+[2m21:52:25[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m21:52:25[22m [36m[1m[vite][22m[39m server restarted.
+[33mThe file does not exist at "D:/GitLAB/hakathon-app/client/node_modules/.vite/deps/@hookform_resolvers_zod.js?v=d3f8d1a3" which is in the optimize deps directory. The dependency might be incompatible with the dep optimizer. Try adding it to `optimizeDeps.exclude`.[39m
+[33mThe file does not exist at "D:/GitLAB/hakathon-app/client/node_modules/.vite/deps/zod.js?v=7a0c4de6" which is in the optimize deps directory. The dependency might be incompatible with the dep optimizer. Try adding it to `optimizeDeps.exclude`.[39m
+[33mThe file does not exist at "D:/GitLAB/hakathon-app/client/node_modules/.vite/deps/react-hook-form.js?v=0c4204bc" which is in the optimize deps directory. The dependency might be incompatible with the dep optimizer. Try adding it to `optimizeDeps.exclude`.[39m
+[2m21:52:29[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33mreact-hook-form, @hookform/resolvers/zod, zod[32m[39m
+[2m21:52:29[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m21:52:35[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m21:52:35[22m [36m[1m[vite][22m[39m server restarted.
+[2m21:52:45[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m21:52:45[22m [36m[1m[vite][22m[39m server restarted.
+[2m21:53:16[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m21:53:16[22m [36m[1m[vite][22m[39m server restarted.
+[2m21:53:20[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m21:53:20[22m [36m[1m[vite][22m[39m server restarted.
+[2m21:53:28[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m21:53:28[22m [36m[1m[vite][22m[39m server restarted.
+[2m21:53:36[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m21:53:36[22m [36m[1m[vite][22m[39m server restarted.
+[2m21:54:11[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m21:54:12[22m [36m[1m[vite][22m[39m server restarted.
+[2m21:54:33[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m21:54:34[22m [36m[1m[vite][22m[39m server restarted.
+[2m22:00:30[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m22:00:30[22m [36m[1m[vite][22m[39m server restarted.
+npm error Lifecycle script `dev` failed with error:
+npm error code 1
+npm error path D:\GitLAB\hakathon-app\client
+npm error workspace chat-client@1.0.0
+npm error location D:\GitLAB\hakathon-app\client
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c vite

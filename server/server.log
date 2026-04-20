@@ -1,0 +1,2078 @@
+
+> chat-server@1.0.0 dev
+> ts-node-dev --respawn --transpile-only src/server.ts
+
+[INFO] 12:51:32 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+Missing Supabase environment variables - auth features may not work
+[INFO] 12:51:48 Restarting: D:\GitLAB\hakathon-app\server\src\config\supabase.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 12:51:52 [32minfo[39m: Server running on port 3000 in development mode
+prisma:info Starting a sqlite pool with 9 connections.
+2026-04-19 12:53:49 [32minfo[39m: Prisma Info Starting a sqlite pool with 9 connections.
+2026-04-19 12:53:49 [34mdebug[39m: Prisma Query
+2026-04-19 12:53:49 [34mdebug[39m: Prisma Query
+2026-04-19 12:53:51 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:05 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:05 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:05 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:05 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:05 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:05 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:05 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:05 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:05 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:06 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:06 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:06 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:09 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:20 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:24 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:24 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:24 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:24 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:24 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:24 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:24 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:24 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:24 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:32 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:32 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:32 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:32 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:32 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:32 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:35 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 12:54:36 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:32 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:33 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:33 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:33 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:33 [34mdebug[39m: Prisma Query
+2026-04-19 13:00:33 [34mdebug[39m: Prisma Query
+2026-04-19 13:01:34 [34mdebug[39m: Prisma Query
+2026-04-19 13:01:34 [34mdebug[39m: Prisma Query
+2026-04-19 13:01:34 [34mdebug[39m: Prisma Query
+2026-04-19 13:01:34 [34mdebug[39m: Prisma Query
+2026-04-19 13:02:35 [34mdebug[39m: Prisma Query
+2026-04-19 13:02:35 [34mdebug[39m: Prisma Query
+2026-04-19 13:02:35 [34mdebug[39m: Prisma Query
+2026-04-19 13:02:35 [34mdebug[39m: Prisma Query
+2026-04-19 13:03:36 [34mdebug[39m: Prisma Query
+2026-04-19 13:03:36 [34mdebug[39m: Prisma Query
+2026-04-19 13:03:36 [34mdebug[39m: Prisma Query
+2026-04-19 13:03:36 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:25 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:29 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:38 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:38 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:38 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:38 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:38 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:38 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:38 [34mdebug[39m: Prisma Query
+2026-04-19 13:07:38 [34mdebug[39m: Prisma Query
+[INFO] 13:14:37 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+[ERROR] 13:14:37 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 13:14:37 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 13:14:51 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+[ERROR] 13:14:52 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 13:14:52 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 15:42:43 Restarting: D:\GitLAB\hakathon-app\server\src\socket\devSocket.ts has been modified
+Missing Supabase environment variables - auth features may not work
+D:\GitLAB\hakathon-app\server\src\socket\devSocket.ts:248
+const getIO = () => {
+      ^
+
+SyntaxError: Identifier 'getIO' has already been declared
+    at wrapSafe (node:internal/modules/cjs/loader:1464:18)
+    at Module._compile (node:internal/modules/cjs/loader:1495:20)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+    at Object.nodeDevHook [as .ts] (D:\GitLAB\hakathon-app\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1091:12)
+[ERROR] 15:43:14 SyntaxError: Identifier 'getIO' has already been declared
+[INFO] 15:43:36 Restarting: D:\GitLAB\hakathon-app\server\src\socket\devSocket.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 15:43:45 [32minfo[39m: Server running on port 3000 in development mode
+[INFO] 15:44:57 Restarting: D:\GitLAB\hakathon-app\server\src\modules\friends\friend.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 15:44:58 [32minfo[39m: Server running on port 3000 in development mode
+[INFO] 15:45:09 Restarting: D:\GitLAB\hakathon-app\server\src\modules\friends\friend.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+[ERROR] 15:45:10 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 15:45:10 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 15:47:29 Restarting: D:\GitLAB\hakathon-app\server\src\modules\friends\friend.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 15:47:31 [32minfo[39m: Server running on port 3000 in development mode
+[INFO] 15:47:54 Restarting: D:\GitLAB\hakathon-app\server\src\modules\friends\friend.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 15:47:55 [32minfo[39m: Server running on port 3000 in development mode
+[INFO] 15:48:04 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+[ERROR] 15:48:05 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 15:48:05 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 15:48:30 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 15:48:31 [32minfo[39m: Server running on port 3000 in development mode
+[INFO] 15:49:12 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 15:49:13 [32minfo[39m: Server running on port 3000 in development mode
+[INFO] 15:52:28 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+[ERROR] 15:53:03 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 15:53:03 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 15:53:34 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+[ERROR] 15:53:35 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 15:53:35 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 15:54:14 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 15:54:15 [32minfo[39m: Server running on port 3000 in development mode
+[INFO] 15:54:27 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+[ERROR] 15:54:28 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 15:54:28 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 15:54:39 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 15:54:40 [32minfo[39m: Server running on port 3000 in development mode
+[INFO] 16:00:51 Restarting: D:\GitLAB\hakathon-app\server\src\socket\devSocket.ts has been modified
+Missing Supabase environment variables - auth features may not work
+[ERROR] 16:00:53 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 16:00:54 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 16:02:37 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 16:02:37 [32minfo[39m: Server running on port 3000 in development mode
+prisma:info Starting a sqlite pool with 9 connections.
+2026-04-19 16:05:29 [32minfo[39m: Prisma Info Starting a sqlite pool with 9 connections.
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:29 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:30 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:33 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:39 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:39 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:39 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:39 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:39 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:39 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:39 [34mdebug[39m: Prisma Query
+2026-04-19 16:05:39 [34mdebug[39m: Prisma Query
+2026-04-19 16:07:00 [34mdebug[39m: Prisma Query
+2026-04-19 16:07:00 [34mdebug[39m: Prisma Query
+2026-04-19 16:07:00 [34mdebug[39m: Prisma Query
+2026-04-19 16:07:00 [34mdebug[39m: Prisma Query
+2026-04-19 16:07:00 [34mdebug[39m: Prisma Query
+2026-04-19 16:07:00 [34mdebug[39m: Prisma Query
+2026-04-19 16:07:00 [34mdebug[39m: Prisma Query
+2026-04-19 16:07:00 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:23:03 [34mdebug[39m: Prisma Query
+2026-04-19 16:31:00 [34mdebug[39m: Prisma Query
+2026-04-19 16:31:00 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:25 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:40 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:40 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:40 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:44 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:44 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:44 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:44 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:44 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:44 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:44 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:44 [34mdebug[39m: Prisma Query
+2026-04-19 16:32:44 [34mdebug[39m: Prisma Query
+[INFO] 16:46:07 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.routes.ts has been modified
+Missing Supabase environment variables - auth features may not work
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (D:\GitLAB\hakathon-app\node_modules\express\lib\router\route.js:216:15)
+    at Function.proto.<computed> [as post] (D:\GitLAB\hakathon-app\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\modules\messages\message.routes.ts:17:8)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+    at Object.nodeDevHook [as .ts] (D:\GitLAB\hakathon-app\node_modules\ts-node-dev\lib\hook.js:63:13)
+[ERROR] 16:46:38 Error: Route.post() requires a callback function but got a [object Undefined]
+[INFO] 16:48:27 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.controller.ts has been modified
+Missing Supabase environment variables - auth features may not work
+[ERROR] 16:48:30 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 16:48:30 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 16:50:04 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+2026-04-19 16:50:05 [32minfo[39m: Server running on port 3000 in development mode
+[INFO] 16:51:02 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.service.ts has been modified
+Missing Supabase environment variables - auth features may not work
+[ERROR] 16:51:36 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 16:51:36 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 19:42:05 Restarting: D:\GitLAB\hakathon-app\server\src\app.ts has been modified
+[INFO] 19:42:21 Restarting: D:\GitLAB\hakathon-app\server\src\app.ts has been modified
+Error: supabaseUrl is required.
+    at validateSupabaseUrl (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\lib\helpers.ts:86:11)
+    at new SupabaseClient (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\SupabaseClient.ts:284:21)
+    at createClient (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\index.ts:65:10)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\middleware\supabaseAuth.ts:9:30)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[ERROR] 19:42:27 Error: supabaseUrl is required.
+[INFO] 19:44:48 Restarting: D:\GitLAB\hakathon-app\server\src\server.ts has been modified
+Error: supabaseUrl is required.
+    at validateSupabaseUrl (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\lib\helpers.ts:86:11)
+    at new SupabaseClient (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\SupabaseClient.ts:284:21)
+    at createClient (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\index.ts:65:10)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\middleware\supabaseAuth.ts:9:30)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[ERROR] 19:44:49 Error: supabaseUrl is required.
+[INFO] 21:47:43 Restarting: D:\GitLAB\hakathon-app\server\src\config\env.ts has been modified
+Error: supabaseUrl is required.
+    at validateSupabaseUrl (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\lib\helpers.ts:86:11)
+    at new SupabaseClient (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\SupabaseClient.ts:284:21)
+    at createClient (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\index.ts:65:10)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\middleware\supabaseAuth.ts:9:30)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[ERROR] 21:47:44 Error: supabaseUrl is required.
+[INFO] 21:48:05 Restarting: D:\GitLAB\hakathon-app\server\src\config\env.ts has been modified
+Error: supabaseUrl is required.
+    at validateSupabaseUrl (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\lib\helpers.ts:86:11)
+    at new SupabaseClient (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\SupabaseClient.ts:284:21)
+    at createClient (D:\GitLAB\hakathon-app\node_modules\@supabase\supabase-js\src\index.ts:65:10)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\middleware\supabaseAuth.ts:9:30)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[ERROR] 21:48:05 Error: supabaseUrl is required.
+[INFO] 22:43:22 Restarting: D:\GitLAB\hakathon-app\server\src\middleware\supabaseAuth.ts has been modified
+[ERROR] 22:43:25 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 22:43:25 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 22:44:20 Restarting: D:\GitLAB\hakathon-app\server\src\modules\auth\supabase.routes.ts has been modified
+[ERROR] 22:44:22 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 22:44:22 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 22:45:29 Restarting: D:\GitLAB\hakathon-app\server\src\app.ts has been modified
+ReferenceError: supabaseAuthenticate is not defined
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\app.ts:50:9)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+    at Object.nodeDevHook [as .ts] (D:\GitLAB\hakathon-app\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1091:12)
+[ERROR] 22:45:31 ReferenceError: supabaseAuthenticate is not defined
+[INFO] 22:45:55 Restarting: D:\GitLAB\hakathon-app\server\src\middleware\supabaseAuth.ts has been modified
+ReferenceError: supabaseAuthenticate is not defined
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\app.ts:50:9)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+    at Object.nodeDevHook [as .ts] (D:\GitLAB\hakathon-app\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1091:12)
+[ERROR] 22:45:56 ReferenceError: supabaseAuthenticate is not defined
+[INFO] 22:46:24 Restarting: D:\GitLAB\hakathon-app\server\src\middleware\supabaseAuth.ts has been modified
+ReferenceError: supabaseAuthenticate is not defined
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\app.ts:50:9)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+    at Object.nodeDevHook [as .ts] (D:\GitLAB\hakathon-app\node_modules\ts-node-dev\lib\hook.js:63:13)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1091:12)
+[ERROR] 22:46:25 ReferenceError: supabaseAuthenticate is not defined
+[INFO] 23:10:45 Restarting: D:\GitLAB\hakathon-app\server\src\app.ts has been modified
+2026-04-19 23:10:49 [32minfo[39m: Server running on port 3000 in development mode
+2026-04-19 23:11:28 [31merror[39m: [object Object]
+[INFO] 23:15:23 Restarting: D:\GitLAB\hakathon-app\server\src\app.ts has been modified
+[ERROR] 23:15:24 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-19 23:15:24 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 00:55:31 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+[ERROR] 00:55:48 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 00:55:48 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 01:25:22 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+[ERROR] 01:25:23 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 01:25:23 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 01:30:02 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+2026-04-20 01:30:04 [32minfo[39m: Server running on port 3000 in development mode
+prisma:info Starting a sqlite pool with 9 connections.
+2026-04-20 01:30:05 [32minfo[39m: Prisma Info Starting a sqlite pool with 9 connections.
+2026-04-20 01:30:05 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:05 [32minfo[39m: Client connected: 4HCJgQ6473GRp5XwAAAB, user: zugrutus
+2026-04-20 01:30:05 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:05 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:05 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:06 [32minfo[39m: Client disconnected: 4HCJgQ6473GRp5XwAAAB, reason: transport close
+2026-04-20 01:30:06 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:06 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:06 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:06 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:06 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:06 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:06 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:07 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [32minfo[39m: Client connected: XegEnDwMrDhNJynFAAAM, user: zugrutus
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [32minfo[39m: Client connected: DcBs8ZFDxONuth3mAAAP, user: zugrutus
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [32minfo[39m: Client connected: VaRKyugsCd6VaLEOAAAQ, user: zugrutus
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [32minfo[39m: Client connected: 3PKxBXsVsaMTwhJZAAAT, user: zugrutus
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [32minfo[39m: Client connected: fp85ZzvgJStOPYbcAAAW, user: zugrutus
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [32minfo[39m: Client connected: qMHD-3HAUkyCqJolAAAU, user: zugrutus
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [32minfo[39m: Client connected: tMU6jHwHxgvzCDsrAAAY, user: zugrutus
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [32minfo[39m: Client connected: aB7uqUBKoaIykOoeAAAa, user: zugrutus
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:08 [32minfo[39m: Client connected: IUFHwK8GGzoMtMlMAAAc, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: jhbX34TcFSQeORTLAAAe, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: AMUP0hr6hAgu9vPSAAAk, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: j3VO6QAm4SD14xQ2AAAl, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: HK-WI_0DV_IZXq-QAAAn, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: L0dKQr4l4PXFHANNAAAo, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: JNnnS2rKAwy1GNhYAAAp, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: JeqCXfU9phVQ3wrcAAAr, user: zugrutus
+2026-04-20 01:30:09 [32minfo[39m: Client connected: L8S1TaQBUf50BEU2AAAt, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: UVYttVmMa8jJfFsGAAAv, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: DjuMuYrx4RKFgzpHAAAx, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: M4wM9nPusJZQbSsKAAA1, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: Jc5hQ0CXc7VPI3vVAAAy, user: zugrutus
+2026-04-20 01:30:09 [32minfo[39m: Client connected: N4Gyfw3B-Fm_kQytAAA4, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: sPc88dlhWHqiX68QAAA2, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: c6E7jxwkEo5hUF9mAAA8, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: 7j8TzfJd90qbQglKAABA, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: 2tCBM4gsTm8WOsvtAAA-, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: tPCnvdm2nFamaYSxAAA9, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: R4F0NxHoVTPUs_RfAABE, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [32minfo[39m: Client connected: WCaEl6yQOECEVkMnAABD, user: zugrutus
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:09 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:10 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:10 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:10 [34mdebug[39m: Prisma Query
+2026-04-20 01:30:10 [34mdebug[39m: Prisma Query
+[INFO] 01:30:29 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+[ERROR] 01:30:30 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 01:30:30 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 01:58:35 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.routes.ts has been modified
+[ERROR] 01:58:51 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 01:58:51 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 02:12:56 Restarting: D:\GitLAB\hakathon-app\server\src\app.ts has been modified
+[ERROR] 02:12:57 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 02:12:57 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 02:14:00 Restarting: D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts has been modified
+2026-04-20 02:14:01 [32minfo[39m: Server running on port 3000 in development mode
+prisma:info Starting a sqlite pool with 9 connections.
+2026-04-20 02:14:02 [32minfo[39m: Prisma Info Starting a sqlite pool with 9 connections.
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: _ep968HFGl-RC9StAAAF, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: w9Y3EeL0BlDLXH2DAAAH, user: gavana
+2026-04-20 02:14:02 [32minfo[39m: Client connected: dsokXgmSz2jxGtY1AAAD, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: oOLOlsv_j7hiy3zTAAAB, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: 4SVznt-MaFD09SyCAAAJ, user: gavana
+2026-04-20 02:14:02 [32minfo[39m: Client connected: ND-MuSZzOsigraVsAAAL, user: gavana
+2026-04-20 02:14:02 [32minfo[39m: Client connected: qes2UW9q0GeGUkatAAAN, user: gavana
+2026-04-20 02:14:02 [32minfo[39m: Client connected: QGv93w4jc8DaxB93AAAP, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: Dxya4pRXp4akMhrlAAAV, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: YAq16_KdTdBVF0FjAAAR, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: OaHZsSJcESV2f8hoAAAd, user: gavana
+2026-04-20 02:14:02 [32minfo[39m: Client connected: tfSpb0nMCyoQLz-PAAAb, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: M_iaInJdMF1Y2P7MAAAX, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: MhgicWtEZfJlaP9kAAAh, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: FfQx4Hh0N8ohFtPdAAAZ, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: Y8ZenclzCg6Y2PfjAAAT, user: gavana
+2026-04-20 02:14:02 [32minfo[39m: Client connected: Elc5kAl-wY8fxBy0AAAj, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: YQYuY2nIxtYxCjmwAAAf, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: lSv0zpQXUANKBPFPAAAl, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: poDTFgl36Oedd4B3AAAn, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: LdACKIoTIbS7FGxcAAAp, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [32minfo[39m: Client connected: pGmCgf0-slslZ0iTAAAr, user: gavana
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:02 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [32minfo[39m: Client connected: B_v7NMXP8pS_2FWhAAAt, user: gavana
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [32minfo[39m: Client connected: 3HaCKlIrN1TSFW_vAAAv, user: gavana
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [32minfo[39m: Client connected: IS-js3Pe0oRE92ykAAAx, user: gavana
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [32minfo[39m: Client connected: LdHxtHhwta8GuK35AAAz, user: gavana
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [32minfo[39m: Client connected: XlRGEX8DRdhMv6L5AAA3, user: gavana
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [32minfo[39m: Client connected: fBZBXxNh7TWxExn0AAA1, user: gavana
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [32minfo[39m: Client connected: WokHwzGEv9g8aal0AAA5, user: gavana
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:03 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [32minfo[39m: Client connected: wVCwJviPZahaGNalAAA9, user: gavana
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [32minfo[39m: Client connected: OuvM1tEhk0vDOr67AAA7, user: gavana
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [32minfo[39m: Client connected: pFczJp2n3Y2yYB9WAAA_, user: gavana
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [32minfo[39m: Client connected: XcX2VWrsYGtAmeQMAABB, user: gavana
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [32minfo[39m: Client connected: r4RhczNgiLWCVE2UAABD, user: gavana
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [32minfo[39m: Client connected: zmp4XqGy8dVQ_gj3AABF, user: gavana
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:50 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: M_iaInJdMF1Y2P7MAAAX, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: pFczJp2n3Y2yYB9WAAA_, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: wVCwJviPZahaGNalAAA9, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: OuvM1tEhk0vDOr67AAA7, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: WokHwzGEv9g8aal0AAA5, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: fBZBXxNh7TWxExn0AAA1, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: LdHxtHhwta8GuK35AAAz, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: IS-js3Pe0oRE92ykAAAx, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: 3HaCKlIrN1TSFW_vAAAv, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: B_v7NMXP8pS_2FWhAAAt, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: Y8ZenclzCg6Y2PfjAAAT, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: YAq16_KdTdBVF0FjAAAR, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: QGv93w4jc8DaxB93AAAP, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: qes2UW9q0GeGUkatAAAN, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: ND-MuSZzOsigraVsAAAL, reason: transport close
+2026-04-20 02:14:52 [32minfo[39m: Client disconnected: XlRGEX8DRdhMv6L5AAA3, reason: transport close
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: 3LElWi_nejy9-ew_AABI, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: SYZx03c0DkSMCOF7AABL, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: iogHP7hqCQdQalYYAABN, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: 3_UOqKw_zJYnTUroAABJ, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: KhWQ6G7-rf_0JXHUAABP, user: gavana
+2026-04-20 02:14:53 [32minfo[39m: Client connected: fG5qLCn5ojz-pAstAABT, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: 1eoQ9J2DUbgskHpCAABR, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: FsOb35s9jCNJ0j1hAABX, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: RJg_We18Jkr84qyFAABZ, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: 79tMFmBDCqwXM8XwAABb, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: f5z7_HAKfL8vEmV9AABd, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: Js3YZ3j-I_2CcrXyAABV, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: Vp0QDsuJvn4Q3zg8AABf, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: F9XjHNGZqCNKeIMaAABh, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: lw7_RsrX0R1UasyaAABj, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [32minfo[39m: Client connected: Bdk30k1xwjyLe1f_AABl, user: gavana
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:14:54 [34mdebug[39m: Prisma Query
+2026-04-20 02:15:09 [34mdebug[39m: Prisma Query
+2026-04-20 02:15:09 [34mdebug[39m: Prisma Query
+2026-04-20 02:15:09 [34mdebug[39m: Prisma Query
+2026-04-20 02:15:09 [34mdebug[39m: Prisma Query
+2026-04-20 02:15:09 [34mdebug[39m: Prisma Query
+prisma:error 
+Invalid `prisma.file.create()` invocation in
+D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts:98:34
+
+  95   fileDataInput.messageId = roomId;
+  96 }
+  97 
+→ 98 const file = await prisma.file.create(
+Foreign key constraint violated: `foreign key`
+2026-04-20 02:15:09 [31merror[39m: Prisma Error 
+Invalid `prisma.file.create()` invocation in
+D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts:98:34
+
+  95   fileDataInput.messageId = roomId;
+  96 }
+  97 
+→ 98 const file = await prisma.file.create(
+Foreign key constraint violated: `foreign key`
+2026-04-20 02:15:09 [31merror[39m: [object Object]
+2026-04-20 02:15:52 [34mdebug[39m: Prisma Query
+2026-04-20 02:15:52 [34mdebug[39m: Prisma Query
+2026-04-20 02:15:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:15:53 [34mdebug[39m: Prisma Query
+2026-04-20 02:16:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:16:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:16:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:16:16 [34mdebug[39m: Prisma Query
+[INFO] 02:17:02 Restarting: D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts has been modified
+[ERROR] 02:17:03 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 02:17:03 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 02:17:14 Restarting: D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts has been modified
+2026-04-20 02:17:15 [32minfo[39m: Server running on port 3000 in development mode
+prisma:info Starting a sqlite pool with 9 connections.
+2026-04-20 02:17:15 [32minfo[39m: Prisma Info Starting a sqlite pool with 9 connections.
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: c-fWQICQVNgEA0RYAAAF, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: itL0jtlltTjD5JaHAAAJ, user: gavana
+2026-04-20 02:17:15 [32minfo[39m: Client connected: 07cdllnsLUu4TQL8AAAD, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: aB7uJrYANeVMvL-xAAAL, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: Q3cWL4k8g3P6SyqGAAAN, user: gavana
+2026-04-20 02:17:15 [32minfo[39m: Client connected: X91JmfRYKhsVUUIWAAAB, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: lOqyGg9JAJ-V9issAAAH, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: 96U7WHhqIcWXrRlPAAAP, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: oNndEsgHPL4HB8qLAAAR, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: BGBZNA_Zr5i984e5AAAT, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: oZ10LoBfGzGZEEJUAAAV, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: Dx6I-Vrr_BhqaPd4AAAZ, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: XL8s-Y8AwiFlaSRLAAAb, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: OZ1dulIgHvLM2LtGAAAY, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: nnm3LkugFKSgQNn9AAAd, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:15 [32minfo[39m: Client connected: o6QQYVHJKOE7rSqcAAAf, user: gavana
+2026-04-20 02:17:15 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: 7xcJzhYGF0KJN-kLAAAh, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: XMY4Tr_0Reb3_jWNAAAj, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: TC-KYgTqCIn2RA0HAAAn, user: gavana
+2026-04-20 02:17:16 [32minfo[39m: Client connected: OF9j1DDzretSQdgCAAAp, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: cPYk5DBFkQsxMBNFAAAl, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: 5JX_EuRNkHucTNybAAAr, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: 0UR6DmNRG0kmrYHfAAAt, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: AIp-bnR4kDOHZkx1AAAv, user: gavana
+2026-04-20 02:17:16 [32minfo[39m: Client connected: 6RJ3VWebay6YBnnWAAAx, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: bhZCNf2kxh6ypexuAAAz, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: IV4HqVUaB_n70sM9AAA1, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: oBiS-_gwkM2uwfs8AAA3, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: 1Ia1KdeJUQXhX_jOAAA7, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: B17bnfmTEqKW4HXtAAA9, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: hR5ftv_CjnvuvPxMAAA5, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: nRPlN4rh-Iqyv3YXAAA_, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: FcXxeQidMhDUCdDfAABB, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: DxBtumf_N8U67OY-AABD, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [32minfo[39m: Client connected: E6BPR-RatHM2X3vSAABF, user: gavana
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:17:16 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:06 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:06 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:06 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:06 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:08 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:08 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:08 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:08 [34mdebug[39m: Prisma Query
+prisma:error 
+Invalid `prisma.file.create()` invocation in
+D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts:90:34
+
+  87   fileDataInput.messageId = roomId;
+  88 }
+  89 
+→ 90 const file = await prisma.file.create(
+Foreign key constraint violated: `foreign key`
+2026-04-20 02:19:08 [31merror[39m: Prisma Error 
+Invalid `prisma.file.create()` invocation in
+D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts:90:34
+
+  87   fileDataInput.messageId = roomId;
+  88 }
+  89 
+→ 90 const file = await prisma.file.create(
+Foreign key constraint violated: `foreign key`
+2026-04-20 02:19:08 [31merror[39m: [object Object]
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: hR5ftv_CjnvuvPxMAAA5, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: FcXxeQidMhDUCdDfAABB, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: cPYk5DBFkQsxMBNFAAAl, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: XMY4Tr_0Reb3_jWNAAAj, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: BGBZNA_Zr5i984e5AAAT, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: oNndEsgHPL4HB8qLAAAR, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: oZ10LoBfGzGZEEJUAAAV, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: E6BPR-RatHM2X3vSAABF, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: DxBtumf_N8U67OY-AABD, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: aB7uJrYANeVMvL-xAAAL, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: B17bnfmTEqKW4HXtAAA9, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: OF9j1DDzretSQdgCAAAp, reason: transport close
+2026-04-20 02:19:11 [32minfo[39m: Client disconnected: 6RJ3VWebay6YBnnWAAAx, reason: transport close
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: iqDIRoJmUk3ep3DBAABH, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: 26DF8uhRXmSXqt3eAABJ, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: ByIBxc9sZSHs5DzmAABR, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: N0wXU1N9_Vt4GgH6AABL, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: w7xKSdiTipmobHffAABN, user: gavana
+2026-04-20 02:19:12 [32minfo[39m: Client connected: fiviiFnQR0FHI8EGAABP, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: puyxj6T7mEwrGfd2AABT, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: tuLetFS-iKSKoowkAABV, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: 6UpJ_tBLAdTeXyLAAABZ, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: D3WzLKrpzoIWP0lWAABX, user: gavana
+2026-04-20 02:19:12 [32minfo[39m: Client connected: xVhGEN_IJ3HWAJ11AABb, user: gavana
+2026-04-20 02:19:12 [32minfo[39m: Client connected: NDRDCKu8O-iOlk0AAABd, user: gavana
+2026-04-20 02:19:12 [32minfo[39m: Client connected: vk_QAMDmQZj-2WwBAABf, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: 3JrMuBS_ntnyEGVIAABh, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: GpDbc_UmHG8Uu_nIAABj, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [32minfo[39m: Client connected: WC6hS47HzzDgDpB1AABl, user: gavana
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:14 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:30 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:30 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:30 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:30 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:30 [34mdebug[39m: Prisma Query
+prisma:error 
+Invalid `prisma.file.create()` invocation in
+D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts:90:34
+
+  87   fileDataInput.messageId = roomId;
+  88 }
+  89 
+→ 90 const file = await prisma.file.create(
+Foreign key constraint violated: `foreign key`
+2026-04-20 02:19:30 [31merror[39m: Prisma Error 
+Invalid `prisma.file.create()` invocation in
+D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts:90:34
+
+  87   fileDataInput.messageId = roomId;
+  88 }
+  89 
+→ 90 const file = await prisma.file.create(
+Foreign key constraint violated: `foreign key`
+2026-04-20 02:19:30 [31merror[39m: [object Object]
+2026-04-20 02:19:51 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:51 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:51 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:51 [34mdebug[39m: Prisma Query
+2026-04-20 02:19:51 [34mdebug[39m: Prisma Query
+prisma:error 
+Invalid `prisma.file.create()` invocation in
+D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts:90:34
+
+  87   fileDataInput.messageId = roomId;
+  88 }
+  89 
+→ 90 const file = await prisma.file.create(
+Foreign key constraint violated: `foreign key`
+2026-04-20 02:19:51 [31merror[39m: Prisma Error 
+Invalid `prisma.file.create()` invocation in
+D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts:90:34
+
+  87   fileDataInput.messageId = roomId;
+  88 }
+  89 
+→ 90 const file = await prisma.file.create(
+Foreign key constraint violated: `foreign key`
+2026-04-20 02:19:51 [31merror[39m: [object Object]
+2026-04-20 02:20:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:20:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:20:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:20:12 [34mdebug[39m: Prisma Query
+2026-04-20 02:21:34 [31merror[39m: [object Object]
+[INFO] 02:23:12 Restarting: D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts has been modified
+[ERROR] 02:23:13 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 02:23:13 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 02:23:20 Restarting: D:\GitLAB\hakathon-app\server\src\modules\uploads\upload.service.ts has been modified
+[ERROR] 02:23:21 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 02:23:21 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 02:29:29 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.controller.ts has been modified
+[ERROR] 02:29:47 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 02:29:47 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 02:30:02 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.service.ts has been modified
+[ERROR] 02:30:03 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 02:30:03 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 02:30:37 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.service.ts has been modified
+2026-04-20 02:30:38 [32minfo[39m: Server running on port 3000 in development mode
+prisma:info Starting a sqlite pool with 9 connections.
+2026-04-20 02:30:39 [32minfo[39m: Prisma Info Starting a sqlite pool with 9 connections.
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: -i0SVA73Wxc6pHNXAAAD, user: gavana
+2026-04-20 02:30:39 [32minfo[39m: Client connected: VN33HK4gLMbPpXCtAAAB, user: gavana
+2026-04-20 02:30:39 [32minfo[39m: Client connected: uYBhYtHLBavVD4VPAAAF, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: qtoj84G2uNcP3YoqAAAI, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: potndY0WlZW3WBRTAAAL, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: DbNZzFEBsbvaOSwoAAAK, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: pN9NGbnCj6kBEXx_AAAN, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: SqNmMz7Ab83Pl1RtAAAP, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: ZZ5uoxrJWCU-7nRBAAAR, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: iN5AHW5oWmxYgMifAAAT, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: BsEHS18RxrhcBl6uAAAX, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: YP8RzyvgeTqA8MVFAAAZ, user: gavana
+2026-04-20 02:30:39 [32minfo[39m: Client connected: k2V8iGIvq-79xlHWAAAV, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: BI0ZW3fZG9yDekKxAAAd, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: H1_lmvrfNf2nleykAAAb, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: mOmeMFPIAg1zFvhzAAAf, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: 7fLgxtbwmyXxNAl5AAAh, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: 8OgWR48KHyYzmNkbAAAj, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: NnPF2Vq1DWfroqltAAAl, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: Git1Mhemr8r-YGyEAAAn, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: aWrQd3hRHwX25wouAAAr, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: loh7_ldxFbJBt-ftAAAp, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: znStbY7tEFi7Z73tAAAt, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: K2YnJo23MldH9VblAAAx, user: gavana
+2026-04-20 02:30:39 [32minfo[39m: Client connected: gMaPgcbLwNhZh_CPAAAv, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: Cemzv8T7mskmdgd9AAAz, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: KgB8KU7HCzA-Z6hmAAA1, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: K3lSXYT9lwkNQtSdAAA6, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: ukqK1PECO5Qy5_tJAAA9, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: 7g8Ms3zH3YVRk2VVAAA7, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: 6fpVvk8LCV0gsXK2AABA, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: bnx0HV-ggg3arSL8AAA4, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: IiISEXY7cQfRrF_gAABD, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: easqn0w8q0p9h0VmAABB, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: gotgqt7Vebc57xPJAABF, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: uVZiA3jAOqx2nDWVAABH, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: 4XNQRVCHRoI2UCIoAABJ, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: V7Mk6pp29uJRjEv6AABL, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: GMrZzE3v0TQlrJzfAABN, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [32minfo[39m: Client connected: giFb8lJSfvTP33PAAABP, user: gavana
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:39 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [32minfo[39m: Client connected: 2R1xTReUnd4WsmhVAABR, user: gavana
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [32minfo[39m: Client connected: o9us3Lk0bt6alPO_AABT, user: gavana
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [32minfo[39m: Client connected: lVpj0ZVH0O1zxpxgAABV, user: gavana
+2026-04-20 02:30:40 [32minfo[39m: Client connected: c8vz9xphgeMR5Er4AABX, user: gavana
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+2026-04-20 02:30:40 [34mdebug[39m: Prisma Query
+[INFO] 02:31:19 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.service.ts has been modified
+[ERROR] 02:31:21 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 02:31:21 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 02:32:38 Restarting: D:\GitLAB\hakathon-app\server\src\modules\messages\message.service.ts has been modified
+[ERROR] 02:32:39 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 02:32:39 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 03:17:40 Restarting: D:\GitLAB\hakathon-app\server\src\modules\rooms\room.service.ts has been modified
+[ERROR] 03:18:03 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 03:18:03 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
+[INFO] 03:19:12 Restarting: D:\GitLAB\hakathon-app\server\src\modules\users\user.service.ts has been modified
+2026-04-20 03:19:12 [32minfo[39m: Server running on port 3000 in development mode
+prisma:info Starting a sqlite pool with 9 connections.
+2026-04-20 03:19:13 [32minfo[39m: Prisma Info Starting a sqlite pool with 9 connections.
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [32minfo[39m: Client connected: m73z7sVaeRlErM-QAAAB, user: gavana
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [32minfo[39m: Client connected: QwCBRzViystZUJrcAAAD, user: gavana
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [32minfo[39m: Client connected: b5qeBAeEmGz4Wot1AAAF, user: gavana
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:19:13 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:05 [32minfo[39m: Client disconnected: QwCBRzViystZUJrcAAAD, reason: transport close
+2026-04-20 03:26:05 [32minfo[39m: Client disconnected: b5qeBAeEmGz4Wot1AAAF, reason: transport close
+2026-04-20 03:26:05 [32minfo[39m: Client disconnected: m73z7sVaeRlErM-QAAAB, reason: transport close
+2026-04-20 03:26:05 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:05 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:05 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [32minfo[39m: Client connected: 1mnip4InjVdPBtYuAAAN, user: gavana
+2026-04-20 03:26:07 [32minfo[39m: Client connected: mU3clf8NbYrJc2beAAAJ, user: gavana
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [32minfo[39m: Client connected: OW9hxNo4GRYCHP_FAAAP, user: gavana
+2026-04-20 03:26:07 [32minfo[39m: Client connected: CzIWII3gxoBxRes1AAAL, user: gavana
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [32minfo[39m: Client connected: Z7Pkwr6xyw6vwIN2AAAH, user: gavana
+2026-04-20 03:26:07 [32minfo[39m: Client connected: UUErdxuglqiQVOnhAAAR, user: gavana
+2026-04-20 03:26:07 [32minfo[39m: Client connected: 9F9tQFtR5IaV-HUCAAAX, user: gavana
+2026-04-20 03:26:07 [32minfo[39m: Client connected: i-M2j0GFedRgk7SOAAAV, user: gavana
+2026-04-20 03:26:07 [32minfo[39m: Client connected: -O_f1qxzgSYuXWdPAAAZ, user: gavana
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [32minfo[39m: Client connected: UUxZUge3Dv0EGjN5AAAT, user: gavana
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [32minfo[39m: Client connected: x41WGntPK9I49SoGAAAb, user: gavana
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [32minfo[39m: Client connected: PWCFKrfFZPQ3P9nCAAAd, user: gavana
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [32minfo[39m: Client connected: nnE62fndD2L4jdHQAAAf, user: gavana
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:26:07 [34mdebug[39m: Prisma Query
+2026-04-20 03:27:08 [34mdebug[39m: Prisma Query
+2026-04-20 03:27:08 [34mdebug[39m: Prisma Query
+2026-04-20 03:27:08 [34mdebug[39m: Prisma Query
+2026-04-20 03:27:08 [34mdebug[39m: Prisma Query
+[INFO] 03:28:20 Restarting: D:\GitLAB\hakathon-app\server\src\server.ts has been modified
+[ERROR] 03:28:45 Error: listen EADDRINUSE: address already in use :::3000
+2026-04-20 03:28:45 [31merror[39m: Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at Object.<anonymous> (D:\GitLAB\hakathon-app\server\src\server.ts:22:12)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._compile (D:\GitLAB\hakathon-app\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at require.extensions..jsx.require.extensions..js (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:114:20)
+    at require.extensions.<computed> (C:\Users\tbadarla\AppData\Local\Temp\ts-node-dev-hook-16835310419157623.js:71:20)
