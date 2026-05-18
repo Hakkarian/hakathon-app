@@ -28,11 +28,21 @@ A full-featured real-time chat application built with Node.js, Express, Socket.i
 ### Using Docker Compose (Recommended)
 
 1. Clone the repository
-2. Copy environment file:
+2. In the project root, create .env and .env.example files both with the following fields (fill in empty ones):
    ```bash
-   cp .env.example .env
+   POSTGRES_USER=
+   POSTGRES_PASSWORD=
+   POSTGRES_DB=
+   JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
+   JWT_REFRESH_SECRET=your-refresh-secret-key-change-this-too
+   NODE_ENV=development
+   PORT=3000
+   VITE_API_URL=http://localhost:3000
+   SUPABASE_URL=
+   SUPABASE_ANON_KEY=
+   SUPABASE_SERVICE_ROLE_KEY=
    ```
-3. Update `.env` with your secrets
+3. Save `.env` and `.env.example` with your secrets
 4. Run:
    ```bash
    docker compose up -d
