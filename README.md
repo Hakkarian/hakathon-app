@@ -28,26 +28,14 @@ A full-featured real-time chat application built with Node.js, Express, Socket.i
 ### Using Docker Compose (Recommended)
 
 1. Clone the repository
-2. In the project root, create .env and .env.example files both with the following fields (fill in empty ones):
    ```bash
-   POSTGRES_USER=
-   POSTGRES_PASSWORD=
-   POSTGRES_DB=
-   JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
-   JWT_REFRESH_SECRET=your-refresh-secret-key-change-this-too
-   NODE_ENV=development
-   PORT=3000
-   VITE_API_URL=http://localhost:3000
-   SUPABASE_URL=
-   SUPABASE_ANON_KEY=
-   SUPABASE_SERVICE_ROLE_KEY=
+   git clone https://github.com/Hakkarian/hakathon-app.git
    ```
-3. Save `.env` and `.env.example` with your secrets
-4. Run:
+3. Run:
    ```bash
    docker compose up -d
    ```
-5. Access the app at http://localhost:5173 (dev) or http://localhost:3000 (prod)
+4. Access the app at http://localhost:5173 (dev) or http://localhost:3000 (prod)
 
 ### Manual Setup
 
