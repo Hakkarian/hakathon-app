@@ -1,5 +1,5 @@
 import axios, { AxiosError, InternalAxiosRequestConfig } from 'axios';
-import { supabase } from '../lib/supabase';
+import { supabase, isSupabaseConfigured } from '../lib/supabase';
 
 const API_URL = import.meta.env.VITE_API_URL || '';
 
@@ -14,10 +14,12 @@ export const api = axios.create({
 // Request interceptor - add Supabase auth token
 api.interceptors.request.use(
   async (config: InternalAxiosRequestConfig) => {
-    const { data: { session } } = await supabase.auth.getSession();
-    const token = session?.access_token;
-    if (token) {
-      config.headers.Authorization = `Bearer ${token}`;
+    if (isSupabaseConfigured) {
+      const { data: { session } } = await supabase.auth.getSession();
+      const token = session?.access_token;
+      if (token) {
+        config.headers.Authorization = `Bearer ${token}`;
+      }
     }
     return config;
   },
@@ -31,7 +33,7 @@ api.interceptors.response.use(
     const originalRequest = error.config as InternalAxiosRequestConfig & { _retry?: boolean };
 
     // Handle 401 errors - token expired or invalid
-    if (error.response?.status === 401 && !originalRequest._retry) {
+    if (error.response?.status === 401 && !originalRequest._retry && isSupabaseConfigured) {
       originalRequest._retry = true;
 
       // Refresh session with Supabase

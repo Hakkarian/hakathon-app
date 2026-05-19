@@ -12,12 +12,17 @@ export const getMyRooms = async (
       throw new NotFoundError('User not found');
     }
 
-    const rooms = await prisma.roomMember.findMany({
+    const memberships = await prisma.roomMember.findMany({
       where: { userId: req.user.id },
       include: {
         room: {
           include: {
-            members: { include: { user: { select: { id: true, username: true, displayName: true, avatarUrl: true, status: true } } } },
+            members: {
+              include: {
+                user: { select: { id: true, username: true, displayName: true, avatarUrl: true, status: true } },
+              },
+            },
+            owner: { select: { id: true, username: true, displayName: true } },
             _count: { select: { members: true } },
           },
         },
@@ -25,7 +30,15 @@ export const getMyRooms = async (
       orderBy: { joinedAt: 'desc' },
     });
 
-    res.json({ rooms: rooms.map((m) => m.room) });
+    const rooms = memberships.map((m) => ({
+      ...m.room,
+      isMember: true,
+      role: m.role,
+      memberCount: m.room._count.members,
+      isBanned: false,
+    }));
+
+    res.json({ rooms });
   } catch (error) {
     next(error);
   }
@@ -39,11 +52,19 @@ export const getPublicRooms = async (
   try {
     const { page = '1', limit = '20' } = req.query;
     const skip = (parseInt(page as string, 10) - 1) * parseInt(limit as string, 10);
+    const userId = req.user?.id;
 
     const [rooms, total] = await Promise.all([
       prisma.room.findMany({
         where: { isPrivate: false, isArchived: false },
-        include: { _count: { select: { members: true } }, owner: { select: { id: true, username: true, displayName: true } } },
+        include: {
+          _count: { select: { members: true } },
+          owner: { select: { id: true, username: true, displayName: true } },
+          members: {
+            where: userId ? { userId } : undefined,
+            select: { role: true },
+          },
+        },
         skip,
         take: parseInt(limit as string, 10),
         orderBy: { createdAt: 'desc' },
@@ -51,7 +72,21 @@ export const getPublicRooms = async (
       prisma.room.count({ where: { isPrivate: false, isArchived: false } }),
     ]);
 
-    res.json({ rooms, total, page: parseInt(page as string, 10), limit: parseInt(limit as string, 10) });
+    const roomsWithMembership = rooms.map((room) => ({
+      id: room.id,
+      name: room.name,
+      description: room.description,
+      isPrivate: room.isPrivate,
+      ownerId: room.ownerId,
+      createdAt: room.createdAt,
+      updatedAt: room.updatedAt,
+      isMember: room.members.length > 0,
+      role: room.members[0]?.role || null,
+      memberCount: room._count.members,
+      isBanned: false,
+    }));
+
+    res.json({ rooms: roomsWithMembership, total, page: parseInt(page as string, 10), limit: parseInt(limit as string, 10) });
   } catch (error) {
     next(error);
   }
@@ -89,10 +124,25 @@ export const createRoom = async (
           create: { userId: req.user.id, role: 'OWNER' },
         },
       },
-      include: { members: { include: { user: { select: { id: true, username: true, displayName: true, avatarUrl: true } } } } },
+      include: {
+        members: {
+          include: { user: { select: { id: true, username: true, displayName: true, avatarUrl: true } } },
+        },
+        owner: { select: { id: true, username: true, displayName: true } },
+        _count: { select: { members: true } },
+      },
     });
 
-    res.status(201).json({ room });
+    // Return room with client-expected fields
+    const roomResponse = {
+      ...room,
+      isMember: true,
+      role: 'OWNER' as const,
+      memberCount: room._count.members,
+      isBanned: false,
+    };
+
+    res.status(201).json({ room: roomResponse });
   } catch (error) {
     next(error);
   }
@@ -109,7 +159,9 @@ export const getRoom = async (
     const room = await prisma.room.findUnique({
       where: { id: roomId },
       include: {
-        members: { include: { user: { select: { id: true, username: true, displayName: true, avatarUrl: true, status: true } } } },
+        members: {
+          include: { user: { select: { id: true, username: true, displayName: true, avatarUrl: true, status: true } } },
+        },
         owner: { select: { id: true, username: true, displayName: true } },
         _count: { select: { members: true } },
       },
@@ -127,7 +179,28 @@ export const getRoom = async (
       if (!member) throw new ForbiddenError('Not a member of this room');
     }
 
-    res.json({ room });
+    // Determine membership for current user
+    let isMember = false;
+    let role: string | null = null;
+    if (req.user) {
+      const membership = await prisma.roomMember.findUnique({
+        where: { roomId_userId: { roomId, userId: req.user.id } },
+      });
+      if (membership) {
+        isMember = true;
+        role = membership.role;
+      }
+    }
+
+    const roomResponse = {
+      ...room,
+      isMember,
+      role,
+      memberCount: room._count.members,
+      isBanned: false,
+    };
+
+    res.json({ room: roomResponse });
   } catch (error) {
     next(error);
   }
@@ -162,7 +235,7 @@ export const joinRoom = async (
       include: { user: { select: { id: true, username: true, displayName: true, avatarUrl: true } } },
     });
 
-    res.status(201).json({ member });
+    res.status(201).json({ member, roomId });
   } catch (error) {
     next(error);
   }
@@ -214,10 +287,22 @@ export const updateRoom = async (
     const room = await prisma.room.update({
       where: { id: roomId },
       data: { ...(name !== undefined && { name }), ...(description !== undefined && { description }), ...(isPrivate !== undefined && { isPrivate }), ...(maxMembers !== undefined && { maxMembers }) },
-      include: { members: { include: { user: { select: { id: true, username: true, displayName: true } } } } },
+      include: {
+        members: { include: { user: { select: { id: true, username: true, displayName: true } } } },
+        owner: { select: { id: true, username: true, displayName: true } },
+        _count: { select: { members: true } },
+      },
     });
 
-    res.json({ room });
+    res.json({
+      room: {
+        ...room,
+        isMember: true,
+        role: member.role,
+        memberCount: room._count.members,
+        isBanned: false,
+      },
+    });
   } catch (error) {
     next(error);
   }
@@ -259,7 +344,19 @@ export const getMembers = async (
       orderBy: { joinedAt: 'asc' },
     });
 
-    res.json({ members });
+    // Map to client-expected RoomMember format
+    const membersResponse = members.map((m) => ({
+      id: m.id,
+      userId: m.userId,
+      username: m.user.username,
+      displayName: m.user.displayName,
+      avatarUrl: m.user.avatarUrl,
+      role: m.role,
+      status: m.user.status,
+      joinedAt: m.joinedAt,
+    }));
+
+    res.json({ members: membersResponse });
   } catch (error) {
     next(error);
   }
