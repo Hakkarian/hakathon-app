@@ -4,9 +4,16 @@ const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
 const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
 if (!supabaseUrl || !supabaseAnonKey) {
-  throw new Error('Missing Supabase environment variables');
+  console.error(
+    'Missing Supabase environment variables. Set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY in your .env file.'
+  );
 }
 
-export const supabase = createClient(supabaseUrl, supabaseAnonKey);
+type ClientType = ReturnType<typeof createClient>;
 
-export type SupabaseClient = typeof supabase;
+export const supabase: ClientType =
+  supabaseUrl && supabaseAnonKey
+    ? createClient(supabaseUrl, supabaseAnonKey)
+    : (null as unknown as ClientType);
+
+export const isSupabaseConfigured = !!(supabaseUrl && supabaseAnonKey);

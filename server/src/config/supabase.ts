@@ -1,4 +1,5 @@
-import { createClient } from '@supabase/supabase-js';
+import { createClient, SupabaseClientOptions } from '@supabase/supabase-js';
+import WebSocket from 'ws';
 import dotenv from 'dotenv';
 
 dotenv.config();
@@ -6,6 +7,9 @@ dotenv.config();
 const supabaseUrl = process.env.SUPABASE_URL || '';
 const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY || '';
 const supabaseAnonKey = process.env.SUPABASE_ANON_KEY || '';
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const wsTransport = WebSocket as any;
 
 // Create Supabase clients
 // Service role client for admin operations
@@ -15,7 +19,10 @@ export const supabase = supabaseUrl && supabaseServiceKey
         autoRefreshToken: false,
         persistSession: false,
       },
-    })
+      realtime: {
+        transport: wsTransport,
+      },
+    } as SupabaseClientOptions<'public'>)
   : null;
 
 // Anon key client for JWT verification
@@ -25,7 +32,10 @@ export const supabaseAuth = supabaseUrl && supabaseAnonKey
         autoRefreshToken: false,
         persistSession: false,
       },
-    })
+      realtime: {
+        transport: wsTransport,
+      },
+    } as SupabaseClientOptions<'public'>)
   : null;
 
 if (!supabaseUrl || !supabaseServiceKey) {
