@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { supabase } from '../lib/supabase';
+import { supabase, isSupabaseConfigured } from '../lib/supabase';
 import type { User, Session } from '@supabase/supabase-js';
 
 interface AuthState {
@@ -25,6 +25,11 @@ export const useSupabaseAuthStore = create<AuthState>((set, get) => ({
   error: null,
 
   initialize: async () => {
+    if (!isSupabaseConfigured) {
+      console.warn('Supabase not configured — auth features disabled');
+      set({ isLoading: false });
+      return;
+    }
     try {
       // Get initial session
       const { data: { session } } = await supabase.auth.getSession();

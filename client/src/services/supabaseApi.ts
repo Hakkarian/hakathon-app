@@ -1,5 +1,5 @@
 import axios, { AxiosError, InternalAxiosRequestConfig } from 'axios';
-import { supabase } from '../lib/supabase';
+import { supabase, isSupabaseConfigured } from '../lib/supabase';
 
 const API_URL = import.meta.env.VITE_API_URL || '';
 
@@ -14,7 +14,8 @@ export const api = axios.create({
 // Request interceptor - add Supabase auth token
 api.interceptors.request.use(
   async (config: InternalAxiosRequestConfig) => {
-    // Get current session from Supabase
+    if (!isSupabaseConfigured) return config;
+
     const { data: { session } } = await supabase.auth.getSession();
 
     if (session?.access_token) {
@@ -32,21 +33,18 @@ api.interceptors.response.use(
     const originalRequest = error.config as InternalAxiosRequestConfig & { _retry?: boolean };
 
     // Handle 401 - token might be expired
-    if (error.response?.status === 401 && !originalRequest._retry) {
+    if (error.response?.status === 401 && !originalRequest._retry && isSupabaseConfigured) {
       originalRequest._retry = true;
 
       try {
-        // Refresh session with Supabase
         const { data: { session }, error: refreshError } = await supabase.auth.refreshSession();
 
         if (refreshError || !session) {
-          // Refresh failed, sign out
           await supabase.auth.signOut();
           window.location.href = '/login';
           return Promise.reject(refreshError);
         }
 
-        // Retry with new token
         originalRequest.headers.Authorization = `Bearer ${session.access_token}`;
         return api(originalRequest);
       } catch (refreshError) {
